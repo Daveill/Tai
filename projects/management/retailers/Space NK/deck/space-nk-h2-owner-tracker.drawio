@@ -1,0 +1,75 @@
+<mxfile host="app.diagrams.net" modified="2026-06-14T13:10:00.000Z" agent="5.0" version="24.7.5" type="device">
+  <diagram id="snk-h2-owner-tracker" name="SNK H2 Owner Tracker">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="SNK H2 Owner Tracker (Separate File)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="500" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="h0" value="Workstream" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;" vertex="1" parent="1"><mxGeometry x="20" y="60" width="270" height="40" as="geometry"/></mxCell>
+        <mxCell id="h1" value="Owner" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;" vertex="1" parent="1"><mxGeometry x="290" y="60" width="180" height="40" as="geometry"/></mxCell>
+        <mxCell id="h2" value="Due Date" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;" vertex="1" parent="1"><mxGeometry x="470" y="60" width="180" height="40" as="geometry"/></mxCell>
+        <mxCell id="h3" value="Status" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;" vertex="1" parent="1"><mxGeometry x="650" y="60" width="170" height="40" as="geometry"/></mxCell>
+        <mxCell id="h4" value="RAG" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;" vertex="1" parent="1"><mxGeometry x="820" y="60" width="120" height="40" as="geometry"/></mxCell>
+        <mxCell id="h5" value="Notes" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;" vertex="1" parent="1"><mxGeometry x="940" y="60" width="480" height="40" as="geometry"/></mxCell>
+
+        <mxCell id="r1c0" value="JUL: Auto Correct Smart Sampling" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="100" width="270" height="42" as="geometry"/></mxCell>
+        <mxCell id="r1c1" value="Charley" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="290" y="100" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r1c2" value="Wk 1 Jul" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="470" y="100" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r1c3" value="[ ] Not Started" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="650" y="100" width="170" height="42" as="geometry"/></mxCell>
+        <mxCell id="r1c4" value="Amber" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1"><mxGeometry x="820" y="100" width="120" height="42" as="geometry"/></mxCell>
+        <mxCell id="r1c5" value="Confirm sample stock before activation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="940" y="100" width="480" height="42" as="geometry"/></mxCell>
+
+        <mxCell id="r2c0" value="AUG: Minis Targeted Cart Special" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="142" width="270" height="42" as="geometry"/></mxCell>
+        <mxCell id="r2c1" value="Nelly" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="290" y="142" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r2c2" value="Wk 1 Aug" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="470" y="142" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r2c3" value="[ ] Not Started" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="650" y="142" width="170" height="42" as="geometry"/></mxCell>
+        <mxCell id="r2c4" value="Green" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="820" y="142" width="120" height="42" as="geometry"/></mxCell>
+        <mxCell id="r2c5" value="Confirm minis availability" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="940" y="142" width="480" height="42" as="geometry"/></mxCell>
+
+        <mxCell id="r3c0" value="SEP: Good Genes + Blemish Sampling" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="184" width="270" height="42" as="geometry"/></mxCell>
+        <mxCell id="r3c1" value="Nelly" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="290" y="184" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r3c2" value="Wk 1 Sep" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="470" y="184" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r3c3" value="[ ] Not Started" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="650" y="184" width="170" height="42" as="geometry"/></mxCell>
+        <mxCell id="r3c4" value="Amber" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1"><mxGeometry x="820" y="184" width="120" height="42" as="geometry"/></mxCell>
+        <mxCell id="r3c5" value="Decide on pre-seeding and sample timing" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="940" y="184" width="480" height="42" as="geometry"/></mxCell>
+
+        <mxCell id="r4c0" value="OCT: Rose Gold + Targeted Cart + Lapse CRM" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="226" width="270" height="42" as="geometry"/></mxCell>
+        <mxCell id="r4c1" value="Marketing" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="290" y="226" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r4c2" value="Wk 39 Oct" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="470" y="226" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r4c3" value="[ ] Not Started" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="650" y="226" width="170" height="42" as="geometry"/></mxCell>
+        <mxCell id="r4c4" value="Green" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="820" y="226" width="120" height="42" as="geometry"/></mxCell>
+        <mxCell id="r4c5" value="Largest spend month; check pacing weekly" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="940" y="226" width="480" height="42" as="geometry"/></mxCell>
+
+        <mxCell id="r5c0" value="NOV: Featured + Bronze + Gift Guide" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="268" width="270" height="42" as="geometry"/></mxCell>
+        <mxCell id="r5c1" value="Nelly" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="290" y="268" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r5c2" value="Wk 40 Nov" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="470" y="268" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r5c3" value="[ ] Not Started" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="650" y="268" width="170" height="42" as="geometry"/></mxCell>
+        <mxCell id="r5c4" value="Amber" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1"><mxGeometry x="820" y="268" width="120" height="42" as="geometry"/></mxCell>
+        <mxCell id="r5c5" value="Need sample deadline confirmed for gift guide" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="940" y="268" width="480" height="42" as="geometry"/></mxCell>
+
+        <mxCell id="r6c0" value="DEC: Plinth 1 + H2 reporting close" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="310" width="270" height="42" as="geometry"/></mxCell>
+        <mxCell id="r6c1" value="Finance + Account" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="290" y="310" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r6c2" value="Wk 46 Dec" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="470" y="310" width="180" height="42" as="geometry"/></mxCell>
+        <mxCell id="r6c3" value="[ ] Not Started" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1"><mxGeometry x="650" y="310" width="170" height="42" as="geometry"/></mxCell>
+        <mxCell id="r6c4" value="Green" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="820" y="310" width="120" height="42" as="geometry"/></mxCell>
+        <mxCell id="r6c5" value="Close campaign performance + lessons learned" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="940" y="310" width="480" height="42" as="geometry"/></mxCell>
+
+        <mxCell id="checkTitle" value="Weekly Check List" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=16;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="20" y="390" width="220" height="30" as="geometry"/></mxCell>
+        <mxCell id="ck1" value="[ ] Update status column for all workstreams" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="430" width="420" height="40" as="geometry"/></mxCell>
+        <mxCell id="ck2" value="[ ] Update RAG based on risk this week" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="478" width="420" height="40" as="geometry"/></mxCell>
+        <mxCell id="ck3" value="[ ] Confirm next activation date still on track" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="526" width="420" height="40" as="geometry"/></mxCell>
+        <mxCell id="ck4" value="[ ] Log blockers and owner actions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;align=left;spacingLeft=8;" vertex="1" parent="1"><mxGeometry x="20" y="574" width="420" height="40" as="geometry"/></mxCell>
+
+        <mxCell id="legendTitle" value="Status Legend" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=16;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="480" y="390" width="180" height="30" as="geometry"/></mxCell>
+        <mxCell id="lg1" value="[ ] Not Started" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="480" y="430" width="180" height="40" as="geometry"/></mxCell>
+        <mxCell id="lg2" value="[~] In Progress" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="480" y="478" width="180" height="40" as="geometry"/></mxCell>
+        <mxCell id="lg3" value="[x] Complete" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="480" y="526" width="180" height="40" as="geometry"/></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

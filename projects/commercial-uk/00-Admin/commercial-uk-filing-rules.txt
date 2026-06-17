@@ -1,0 +1,9 @@
+Commercial UK Filing Rules
+
+1) Save all working and final files in the Commercial UK OneDrive folder structure.
+2) Do not keep final files in Teams chat or channel file roots.
+3) Use naming format: YYYY-MM-DD_Client_DocType_Topic_v01
+4) One active master file per topic.
+5) Move superseded versions to 09-Archive.
+6) Post OneDrive link back into Teams after moving any shared file.
+7) Complete weekly 15-minute hygiene check every Friday.
