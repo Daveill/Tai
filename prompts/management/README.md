@@ -6,6 +6,7 @@ This folder contains the initial prompt definitions for the management agents.
 - `charley.agent.md` — National Account Manager role and behavior, reporting to Nelly.
 - `dana.agent.md` — National Account Manager role and behavior, reporting to Nelly.
 - `meli.agent.md` — National Account Manager role and behavior, based in France, covering the EU, and reporting to Nelly.
+- `norah.agent.md` — Task coordination and workload management role for tracking actions, owners, and deadlines.
 - `phoebe.agent.md` — National Account Manager role and behavior, reporting to Nelly.
 - `project-strategy.agent.md` — Strategy Planner role and behavior.
 
